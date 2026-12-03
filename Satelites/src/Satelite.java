@@ -24,7 +24,7 @@ public abstract class Satelite {
 	}
 	
 	private int calcularMasa(){
-		return(500 + getCantidadAntenas() + 600);
+		return(500 + (20*getCantidadAntenas()) + 600);
 	}
 	
 	public boolean hibernando(){
